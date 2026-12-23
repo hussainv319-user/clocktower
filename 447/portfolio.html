@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Student Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2>My Portfolio</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h1>Hello, I'm <span>Your Name</span></h1>
+            <h3>ECE Student | Future Developer</h3>
+            <p>
+                Welcome to my personal portfolio website.
+                I am passionate about technology,
+                programming and innovation.
+            </p>
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p>
+                I am pursuing B.Tech in Electronics and
+                Communication Engineering.
+
+                I am interested in programming, web development,
+                VLSI and electronic projects.
+
+                My goal is to become a skilled engineer
+                and develop innovative technologies.
+            </p>
+
+            <div class="details">
+                <p><b>Name:</b> Your Name</p>
+                <p><b>Department:</b> ECE</p>
+                <p><b>Qualification:</b> B.Tech</p>
+                <p><b>College:</b> Your College Name</p>
+                <p><b>Location:</b> Andhra Pradesh</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">C Programming</div>
+            <div class="skill-card">Electronics</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Automatic Water Tap</h3>
+                <p>
+                    A smart water-saving project using
+                    IR sensors to control water flow
+                    automatically.
+                </p>
+                <p><b>Technology:</b> IR Sensor, Arduino</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Automatic Water Pump</h3>
+                <p>
+                    An automatic irrigation system
+                    using a soil moisture sensor
+                    to monitor soil conditions.
+                </p>
+                <p><b>Technology:</b> Sensor, Controller, Relay</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A personal website developed
+                    using HTML, CSS and JavaScript.
+                </p>
+                <p><b>Technology:</b> HTML, CSS, JS</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements">
+        <h2>My Achievements</h2>
+        <div class="achievement-card">
+            <p>• Technical Workshops</p>
+            <p>• Programming Certifications</p>
+            <p>• Academic Achievements</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="contact-details">
+            <p>Email: yourmail@gmail.com</p>
+            <p>Phone: Your Phone Number</p>
+            <p>LinkedIn: Your LinkedIn Profile</p>
+            <p>GitHub: Your GitHub Profile</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <input type="text" id="subject"
+                   placeholder="Subject" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name | Student Portfolio</p>
+    </footer>
+
+    <script src="potrfolio.js"></script>
+</body>
+</html>
